@@ -4,7 +4,7 @@ A user will be able to create a booking based on availability, they will also be
 
 # Reviews
 
-A user will be able to post a comment to a song, update that comment, and delete the comment.
+A user will be able to post a review on a spot, update that review, and delete the review.
 
 # Search
 
