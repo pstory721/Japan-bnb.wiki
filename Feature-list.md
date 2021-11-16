@@ -2,6 +2,10 @@
 
 A user will be able to create a booking based on availability, they will also be able to see the bookings in a convenient spot.
 
+# Bookings
+
+A user will be able to browse spots in a convenient manor, while a host user can add new spots they are hosting. 
+
 # Reviews
 
 A user will be able to post a review on a spot, update that review, and delete the review.
