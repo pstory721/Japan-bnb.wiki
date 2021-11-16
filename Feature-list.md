@@ -2,7 +2,7 @@
 
 A user will be able to create a booking based on availability, they will also be able to see the bookings in a convenient spot.
 
-# Bookings
+# Spots
 
 A user will be able to browse spots in a convenient manor, while a host user can add new spots they are hosting. 
 
